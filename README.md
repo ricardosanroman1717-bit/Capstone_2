@@ -1,30 +1,22 @@
-# \# Capstone 2 - EmporiUm Sales Analysis
 
-# 
+# Capstone 2 - EmporiUm Sales Analysis
 
-# This project analyzes EmporiUm's in-store sales across Massachusetts and Texas from 2022 to 2025 using Python, Pandas, Matplotlib, and Jupyter Notebook. The analysis addresses six business questions covering territory managers, store locations, monthly revenue, store performance rankings, top customers, product category performance, and marketing recommendations for the next quarter. Throughout the project, I practiced data cleaning, merging datasets, filtering, grouping, aggregation, sorting, and data validation to ensure accurate results. Two Matplotlib visualizations were created to compare monthly revenue trends and product category performance across both territories. The findings were used to develop data-driven marketing recommendations focused on revenue growth, store performance, product bundling, and customer engagement. Git and GitHub were used for version control and project documentation.
+This project analyzes in-store sales across Massachusetts and Texas from 2022 to 2025 using Python, Pandas, Matplotlib, and Jupyter Notebook.
 
-# 
+The analysis focuses on monthly revenue, store performance, top customers, product categories, and marketing recommendations.
 
-# \## Project Files
+## Project Files
 
-# 
+- Sanroman_sales_analysis.ipynb - Complete sales analysis
+- data/ - Source datasets
+- charts/ - Matplotlib visualizations
+- Capstone 2 - EmporiUm Sales Analysis.pptx - PowerPoint presentation
 
-# \- `Sanroman\_sales\_analysis.ipynb` — Complete sales analysis
+## Video Presentation
 
-# \- `data/` — Source datasets
+[Watch my 10-minute presentation](https://drive.google.com/file/d/1nikxC3l58osEiCl8H3mUHf4FIk5LPNW1/view?usp=sharing)
 
-# \- `charts/` — Matplotlib visualizations
 
-# \- PowerPoint presentation — Pending
+## How to Run
 
-# \- 10-minute MP4 presentation — Pending
-
-# 
-
-# \## Video Presentation
-
-# 
-
-# Video link will be added upon completion.
-
+Open Sanroman_sales_analysis.ipynb in Jupyter Notebook and run all cells. Python, Pandas, and Matplotlib are required.
